@@ -1,0 +1,9 @@
+PyYAML>=6.0
+numpy>=1.24
+fastapi>=0.110
+uvicorn[standard]>=0.27
+# Optional camera/detection dependencies:
+# opencv-python>=4.8
+# ultralytics>=8.2
+# Optional serial LiDAR dependency:
+# pyserial>=3.5
