@@ -1,0 +1,31 @@
+robot:
+  name: edge-ai-rescue-robot
+  loop_hz: 5
+
+camera:
+  enabled: false
+  device: 0
+  width: 640
+  height: 480
+
+detector:
+  enabled: false
+  model_path: yolo11n.pt
+  confidence: 0.45
+
+lidar:
+  enabled: false
+  port: /dev/ttyUSB0
+  baudrate: 115200
+  # Generic adapter is deliberately disabled until the sensor protocol is known.
+  min_obstacle_distance_m: 0.60
+
+motors:
+  enabled: false
+  backend: simulation
+  max_speed: 0.20
+  # Hardware adapter must be implemented for your exact motor driver.
+
+api:
+  host: 127.0.0.1
+  port: 8000
